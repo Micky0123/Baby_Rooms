@@ -1,0 +1,40 @@
+﻿.myRow {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media screen and (min-width: 767px) and (max-width: 990px) {
+    /*.myRow {
+        flex-direction: column;
+    }*/
+    .myColumn {
+        flex: 0%;
+    }
+
+    #fullGalery {
+        width:100%;
+        padding:100px 0px 0px 0px;
+    }
+
+    #gallery {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    /*.myRow {
+        flex-direction: column;
+    }*/
+    .myColumn {
+        flex: 50%;
+    }
+
+    #fullGalery {
+        width: 100%;
+        padding: 100px 0px 0px 0px;
+    }
+
+    #gallery {
+        width: 100%;
+    }
+}

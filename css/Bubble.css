@@ -1,0 +1,143 @@
+﻿body {
+    margin: 0;
+    font-family: montserrat, arial, verdana;
+}
+
+
+footer {
+    background-color: #e1998b;
+    z-index: 9999;
+    height:500px;
+}
+
+@media screen and (min-width: 1040px)
+{
+    footer {
+        height: 300px;
+    }
+}
+
+.footer2 .column {
+    width: 20%;
+    margin: 0% 1%;
+    display: inline-block;
+}
+
+    .footer2 .column ul {
+        width: 100%;
+    }
+
+        .footer2 .column ul li {
+            list-style: none;
+            padding: 5px 0px;
+            color: gray;
+        }
+
+            .footer2 .column ul li a {
+                text-decoration: none;
+                font-size: 1em;
+                color: gray;
+                transition: 0.5s;
+            }
+
+                .footer2 .column ul li a:hover {
+                    color: #f1b0b0;
+                }
+
+        .footer2 .column ul .title {
+            font-family: montserrat, arial, verdana;
+            font-size: 1.2em;
+            color: #fff;
+        }
+
+        .footer2 .column ul li input {
+            padding: 10px 5px;
+            outline: none;
+            border: 0;
+            width: 70%;
+            height: 40px;
+            color: #f1b0b0;
+        }
+
+        .footer2 .column ul li .btn1 {
+            outline: none;
+            border: 0;
+            padding: 5px;
+            color: #fff;
+            height: 44px;
+            position: relative;
+            top: 1px;
+            font-size: 0.5em;
+            background: #f1b0b0;
+        }
+
+        .footer2 .column ul li i {
+            font-size: 2em;
+            margin: 0px 10px;
+        }
+
+.sub-footer2 {
+    background: gray;
+    padding: 5px 0px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 12px;
+    font-family: montserrat, arial, verdana;
+}
+
+@media (max-width:790px) {
+    .footer2 .column {
+        width: 90%;
+        display: block;
+        margin: 0% 0%;
+    }
+
+        .footer2 .column:nth-child(2), .footer2 .column:nth-child(3) {
+            width: 40%;
+            display: inline-block;
+        }
+
+    div.page {
+        margin-left: +75px;
+    }
+}
+
+@media (min-width:791px) {
+    .footer2 .column ul li input {
+        padding: 5px 5px;
+        outline: none;
+        border: 0;
+        width: 70%;
+        height: 34px;
+        color: #1e1e1e;
+    }
+
+    .footer2 .column ul li .btn1 {
+        position: relative;
+        top: 2px;
+    }
+}
+
+@media (max-width:940px) {
+    .footer2 .column ul li input {
+        padding: 5px 5px;
+        outline: none;
+        border: 0;
+        width: 55%;
+        height: 34px;
+        color: #1e1e1e;
+    }
+
+    .footer2 .column ul li .btn1 {
+        position: relative;
+        top: 2px;
+    }
+
+    column.ul.li.a.social icon {
+        width: 10px;
+    }
+}
+
+#love {
+    height: 15px;
+}

@@ -1,0 +1,416 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{989FE928-23BB-488C-9B47-4D939C0BF6D5}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>myProject</RootNamespace>
+    <AssemblyName>myProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44361</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="css\About.css" />
+    <Content Include="css\Animation.css" />
+    <Content Include="css\background.css" />
+    <Content Include="css\Bigimage.css" />
+    <Content Include="css\Footer.css" />
+    <Content Include="css\Footer2.css" />
+    <Content Include="css\Header.css" />
+    <Content Include="css\Home.css" />
+    <Content Include="css\PageImg.css" />
+    <Content Include="css\ResponsiveImages.css" />
+    <Content Include="css\ScrollUp.css" />
+    <Content Include="css\Slider.css" />
+    <Content Include="css\Bubble.css" />
+    <Content Include="css\GaleryImages.css" />
+    <Content Include="gsap-member\gsap-member\docs-link.html" />
+    <Content Include="gsap-member\gsap-member\esm\all.js" />
+    <Content Include="gsap-member\gsap-member\esm\CSSPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\CSSRulePlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\CustomEase.js" />
+    <Content Include="gsap-member\gsap-member\esm\Draggable.js" />
+    <Content Include="gsap-member\gsap-member\esm\EaselPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\EasePack.js" />
+    <Content Include="gsap-member\gsap-member\esm\Flip.js" />
+    <Content Include="gsap-member\gsap-member\esm\gsap-core.js" />
+    <Content Include="gsap-member\gsap-member\esm\index.js" />
+    <Content Include="gsap-member\gsap-member\esm\MotionPathPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\Observer.js" />
+    <Content Include="gsap-member\gsap-member\esm\PixiPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\ScrollToPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\ScrollTrigger.js" />
+    <Content Include="gsap-member\gsap-member\esm\TextPlugin.js" />
+    <Content Include="gsap-member\gsap-member\esm\utils\matrix.js" />
+    <Content Include="gsap-member\gsap-member\esm\utils\paths.js" />
+    <Content Include="gsap-member\gsap-member\esm\utils\strings.js" />
+    <Content Include="gsap-member\gsap-member\getting-started-link.html" />
+    <Content Include="gsap-member\gsap-member\minified\CSSRulePlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\CustomEase.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\Draggable.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\EaselPlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\EasePack.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\Flip.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\gsap.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\MotionPathPlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\Observer.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\PixiPlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\ScrollToPlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\ScrollTrigger.min.js" />
+    <Content Include="gsap-member\gsap-member\minified\TextPlugin.min.js" />
+    <Content Include="gsap-member\gsap-member\src\all.js" />
+    <Content Include="gsap-member\gsap-member\src\CSSPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\CSSRulePlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\CustomEase.js" />
+    <Content Include="gsap-member\gsap-member\src\Draggable.js" />
+    <Content Include="gsap-member\gsap-member\src\EaselPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\EasePack.js" />
+    <Content Include="gsap-member\gsap-member\src\Flip.js" />
+    <Content Include="gsap-member\gsap-member\src\gsap-core.js" />
+    <Content Include="gsap-member\gsap-member\src\index.js" />
+    <Content Include="gsap-member\gsap-member\src\MotionPathPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\Observer.js" />
+    <Content Include="gsap-member\gsap-member\src\PixiPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\ScrollToPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\ScrollTrigger.js" />
+    <Content Include="gsap-member\gsap-member\src\TextPlugin.js" />
+    <Content Include="gsap-member\gsap-member\src\utils\matrix.js" />
+    <Content Include="gsap-member\gsap-member\src\utils\paths.js" />
+    <Content Include="gsap-member\gsap-member\src\utils\strings.js" />
+    <Content Include="gsap-member\gsap-member\umd\all.js" />
+    <Content Include="gsap-member\gsap-member\umd\CSSRulePlugin.js" />
+    <Content Include="gsap-member\gsap-member\umd\CustomEase.js" />
+    <Content Include="gsap-member\gsap-member\umd\Draggable.js" />
+    <Content Include="gsap-member\gsap-member\umd\EaselPlugin.js" />
+    <Content Include="gsap-member\gsap-member\umd\EasePack.js" />
+    <Content Include="gsap-member\gsap-member\umd\Flip.js" />
+    <Content Include="gsap-member\gsap-member\umd\gsap.js" />
+    <Content Include="gsap-member\gsap-member\umd\MotionPathPlugin.js" />
+    <Content Include="gsap-member\gsap-member\umd\Observer.js" />
+    <Content Include="gsap-member\gsap-member\umd\PixiPlugin.js" />
+    <Content Include="gsap-member\gsap-member\umd\ScrollToPlugin.js" />
+    <Content Include="gsap-member\gsap-member\umd\ScrollTrigger.js" />
+    <Content Include="gsap-member\gsap-member\umd\TextPlugin.js" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\._docs-link.html" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\._getting-started-link.html" />
+    <Content Include="img\8_black-scaled.jpg" />
+    <Content Include="img\91.jpg" />
+    <Content Include="img\bunny.jpg" />
+    <Content Include="img\bunny.png" />
+    <Content Include="img\bunny1.png" />
+    <Content Include="img\logo.png" />
+    <Content Include="img\איש.png" />
+    <Content Include="img\חדר ילדים\ילדים %281%29.jpeg" />
+    <Content Include="img\חדר ילדים\ילדים %281%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2810%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2811%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2812%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2813%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2814%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2815%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2816%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %2817%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %282%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %283%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %284%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %285%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %286%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %287%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %288%29.jpg" />
+    <Content Include="img\חדר ילדים\ילדים %289%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %281%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %281%29.PNG" />
+    <Content Include="img\חדרי נסיכות\בנות %2810%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %2811%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %2812%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %2813%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %2814%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %2815%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %282%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %283%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %284%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %285%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %286%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %287%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %288%29.jpg" />
+    <Content Include="img\חדרי נסיכות\בנות %289%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %281%29.jpeg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %281%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %281%29.PNG" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2810%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2811%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2812%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2813%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2814%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2815%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2816%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2817%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2818%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2819%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %282%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %282%29.png" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2820%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2821%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2822%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2823%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2824%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %2825%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %283%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %284%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %285%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %286%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %287%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %288%29.jpg" />
+    <Content Include="img\חדרי תינוקות\תינוקות %289%29.jpg" />
+    <Content Include="img\חץ.png" />
+    <Content Include="img\כוכב.png" />
+    <Content Include="img\לב.png" />
+    <Content Include="img\לדף הבית\בנות %2811%29.jpg" />
+    <Content Include="img\לדף הבית\בנות %289%29.jpg" />
+    <Content Include="img\לדף הבית\ילדים %2813%29.jpg" />
+    <Content Include="img\לדף הבית\ילדים %2817%29.jpg" />
+    <Content Include="img\לדף הבית\תינוקות %281%29.PNG" />
+    <Content Include="img\לדף הבית\תינוקות %286%29.png" />
+    <Content Include="img\לדף הבית\תינוקות %287%29.jpg" />
+    <Content Include="img\לוגו.png" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %281%29.jpeg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %281%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %282%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %283%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %284%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %285%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %286%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %287%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %288%29.jpg" />
+    <Content Include="img\עוד תמונות\ילדים\ילדים %289%29.jpg" />
+    <Content Include="img\עוד תמונות\נסיכות\נסיכות %281%29.jpg" />
+    <Content Include="img\עוד תמונות\נסיכות\נסיכות %282%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %281%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %281%29.png" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %2810%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %2811%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %282%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %283%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %284%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %285%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %286%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %287%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %288%29.jpg" />
+    <Content Include="img\עוד תמונות\תינוקות\תינוקות %289%29.jpg" />
+    <Content Include="img\צור קשר.png" />
+    <Content Include="img\קשת.png" />
+    <Content Include="img\תינוקות %281%29.jpeg" />
+    <Content Include="img\תינוקות %2819%29.jpg" />
+    <Content Include="img\תינוקות %2821%29.jpg" />
+    <Content Include="img\תינוקות %287%29.jpg" />
+    <Content Include="img\תינוקות %289%29.jpg" />
+    <Content Include="img\תמונה1.jpg" />
+    <Content Include="img\‏‏אישה.png" />
+    <Content Include="pages\About.html" />
+    <Content Include="pages\Baby.html" />
+    <Content Include="Scripts\Bigimage.js" />
+    <Content Include="pages\Child.html" />
+    <Content Include="pages\Contact.html" />
+    <Content Include="Scripts\Content.js" />
+    <Content Include="pages\Girl.html" />
+    <Content Include="pages\Home.html" />
+    <Content Include="Scripts\Home.js" />
+    <Content Include="img\ילדים %289%29.jpg" />
+    <Content Include="Scripts\ScrollUp.js" />
+    <Content Include="bootstrap\bootstrap.bundle.js" />
+    <Content Include="bootstrap\bootstrap.bundle.min.js" />
+    <Content Include="bootstrap\bootstrap.esm.js" />
+    <Content Include="bootstrap\bootstrap.esm.min.js" />
+    <Content Include="bootstrap\bootstrap.js" />
+    <Content Include="bootstrap\bootstrap.min.js" />
+    <Content Include="Scripts\Slider.js" />
+    <Content Include="video\עיצוב בית יוקרתי יוסי לוי עיצוב פנים.mp4" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="img\חדר ילדים\Thumbs.db" />
+    <Content Include="img\חדר ילדים\ילדים %281%29.webp" />
+    <Content Include="img\חדרי נסיכות\Thumbs.db" />
+    <Content Include="img\חדרי נסיכות\בנות %281%29.webp" />
+    <Content Include="img\חדרי נסיכות\בנות %282%29.webp" />
+    <Content Include="img\חדרי תינוקות\Thumbs.db" />
+    <Content Include="img\חדרי תינוקות\תינוקות %281%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %282%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %283%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %284%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %285%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %286%29.webp" />
+    <Content Include="img\חדרי תינוקות\תינוקות %287%29.webp" />
+    <Content Include="img\עוד תמונות\נסיכות\נסיכות %281%29.webp" />
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="gsap-member\gsap-member\.DS_Store" />
+    <Content Include="gsap-member\gsap-member\esm\.DS_Store" />
+    <Content Include="gsap-member\gsap-member\minified\.DS_Store" />
+    <Content Include="gsap-member\gsap-member\minified\CSSRulePlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\CustomEase.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\Draggable.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\EaselPlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\EasePack.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\Flip.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\gsap.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\MotionPathPlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\Observer.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\PixiPlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\ScrollToPlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\ScrollTrigger.min.js.map" />
+    <Content Include="gsap-member\gsap-member\minified\TextPlugin.min.js.map" />
+    <Content Include="gsap-member\gsap-member\npm-install-this\.DS_Store" />
+    <Content Include="gsap-member\gsap-member\npm-install-this\gsap-bonus.tgz" />
+    <Content Include="gsap-member\gsap-member\src\.DS_Store" />
+    <Content Include="gsap-member\gsap-member\umd\.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\._.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\esm\._.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\minified\._.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\npm-install-this\._.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\src\._.DS_Store" />
+    <Content Include="gsap-member\__MACOSX\gsap-member\umd\._.DS_Store" />
+    <None Include="packages.config" />
+    <Content Include="bootstrap\bootstrap.min.js.map" />
+    <Content Include="bootstrap\bootstrap.js.map" />
+    <Content Include="bootstrap\bootstrap.esm.min.js.map" />
+    <Content Include="bootstrap\bootstrap.esm.js.map" />
+    <Content Include="bootstrap\bootstrap.bundle.min.js.map" />
+    <Content Include="bootstrap\bootstrap.bundle.js.map" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>57863</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44361/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

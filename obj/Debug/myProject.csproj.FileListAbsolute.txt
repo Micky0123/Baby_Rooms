@@ -1,0 +1,236 @@
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\myProject.dll.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\myProject.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\myProject.pdb
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csc.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csc.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csc.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csi.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csi.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\csi.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.AppContext.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Console.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\vbc.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\vbc.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\vbc.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\obj\Debug\myProject.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\obj\Debug\myProject.csproj.CopyComplete
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\obj\Debug\myProject.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\obj\Debug\myProject.pdb
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\myProject\obj\Debug\myProject.csprojAssemblyReference.cache
+C:\Users\טננבוים\Pictures\myProject\bin\myProject.dll.config
+C:\Users\טננבוים\Pictures\myProject\bin\myProject.dll
+C:\Users\טננבוים\Pictures\myProject\bin\myProject.pdb
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csc.exe
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csc.exe.config
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csc.rsp
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csi.exe
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csi.exe.config
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\csi.rsp
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.AppContext.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Console.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.IO.Compression.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Net.Http.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Net.Sockets.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.ValueTuple.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Xml.XPath.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\vbc.exe
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\vbc.exe.config
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\vbc.rsp
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\VBCSCompiler.exe
+C:\Users\טננבוים\Pictures\myProject\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\טננבוים\Pictures\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\טננבוים\Pictures\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\טננבוים\Pictures\myProject\obj\Debug\myProject.csproj.AssemblyReference.cache
+C:\Users\טננבוים\Pictures\myProject\obj\Debug\myProject.csproj.CoreCompileInputs.cache
+C:\Users\טננבוים\Pictures\myProject\obj\Debug\myProject.csproj.CopyComplete
+C:\Users\טננבוים\Pictures\myProject\obj\Debug\myProject.dll
+C:\Users\טננבוים\Pictures\myProject\obj\Debug\myProject.pdb
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\myProject.dll.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\myProject.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\myProject.pdb
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csc.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csc.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csc.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csi.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csi.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\csi.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.AppContext.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Console.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\vbc.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\vbc.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\vbc.rsp
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\obj\Debug\myProject.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\obj\Debug\myProject.csproj.CopyComplete
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\obj\Debug\myProject.dll
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\obj\Debug\myProject.pdb
+C:\Users\user\Desktop\תכנות\הפרוייייייייייקט\כולל תמונות מתוקנות\myProject\obj\Debug\myProject.csprojAssemblyReference.cache
+C:\Users\user\Videos\myProject\bin\myProject.dll.config
+C:\Users\user\Videos\myProject\bin\myProject.dll
+C:\Users\user\Videos\myProject\bin\myProject.pdb
+C:\Users\user\Videos\myProject\bin\roslyn\csc.exe
+C:\Users\user\Videos\myProject\bin\roslyn\csc.exe.config
+C:\Users\user\Videos\myProject\bin\roslyn\csc.rsp
+C:\Users\user\Videos\myProject\bin\roslyn\csi.exe
+C:\Users\user\Videos\myProject\bin\roslyn\csi.exe.config
+C:\Users\user\Videos\myProject\bin\roslyn\csi.rsp
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Videos\myProject\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.AppContext.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Console.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Videos\myProject\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Videos\myProject\bin\roslyn\vbc.exe
+C:\Users\user\Videos\myProject\bin\roslyn\vbc.exe.config
+C:\Users\user\Videos\myProject\bin\roslyn\vbc.rsp
+C:\Users\user\Videos\myProject\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Videos\myProject\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Videos\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Videos\myProject\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Videos\myProject\obj\Debug\myProject.csproj.AssemblyReference.cache
+C:\Users\user\Videos\myProject\obj\Debug\myProject.csproj.CoreCompileInputs.cache
+C:\Users\user\Videos\myProject\obj\Debug\myProject.csproj.CopyComplete
+C:\Users\user\Videos\myProject\obj\Debug\myProject.dll
+C:\Users\user\Videos\myProject\obj\Debug\myProject.pdb

@@ -1,0 +1,295 @@
+﻿
+
+/**********************/
+/*הדף הפנימי-תינוקות, בנים ובנות*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*html {
+    מעבר צבעים*******
+    font-family: "Sora", sans-serif;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    animation: gradient 7s ease infinite;
+    background-size: 400% 400%;
+}*/
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/******************************************/
+.allCircle {
+    position: center;
+    display: flex;
+}
+
+.image-with-text {
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+}
+
+.circle {
+    border-radius: 100%;
+    width:250px;
+    box-shadow: 4px 0 5px 0 rgb(0 0 0 / 65%);
+}
+
+    .circle:hover {
+/*        filter: brightness(0.58);
+*/    }
+
+.aClass {
+    width: 250px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: #e1998b;
+    font-size: x-large;
+    margin-right:20%;
+}
+
+@media screen and (max-width: 636px) {
+    .aClass {
+        margin-left: 25%;
+    }
+}
+
+@media screen and (max-width: 510px) {
+    .aClass {
+        margin-left: 18%;
+    }
+}
+
+#girl {
+    color: #d5b3a2;
+}
+#boy {
+    color: #c6cc1f;
+}
+#baby {
+    color: #99b8b3;
+}
+/*****************************************/
+/* התמונות הפנימיות-הריבועים*/
+.s-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    /*    padding: 2em;*/
+}
+
+
+.s-heading {
+    font-size: 2em;
+    padding-top: 2em;
+}
+
+.s {
+    /* height: 75%; */
+    /* width: 90%; */
+    /* background-color: rgba(255, 255, 255, 0.434); */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3em;
+}
+#s-top {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+}
+.s-box {
+    height: 300px;
+    width: 300px;
+    background-color: rgba(30, 30, 30, 0.256);
+    box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.452);
+    backdrop-filter: blur(20px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+    overflow: hidden;
+}
+
+.s-button {
+    position: absolute;
+    opacity: 0;
+    top: 100%;
+    transition: opacity 0.3s ease, top 0.3s ease-in-out;
+    filter: drop-shadow(0px 1px 3px black);
+}
+
+    .s-button button {
+        height: 2.5em;
+        width: 8em;
+        border: solid 1px white;
+        border-radius: 2em;
+        background-color: black;
+        color: white;
+        background-color: white;
+        color: black;
+        transition: background-color 0.3s ease;
+        cursor: pointer;
+    }
+
+        .s-button button:hover {
+            background-color: black;
+            color: white;
+        }
+
+.s-img {
+    height: 300px;
+    width: 300px;
+    overflow: hidden;
+    /* object-fit: fill; */
+    /* object-fit: cover; */
+    display: flex;
+    transition: all 0.5s ease;
+}
+
+.s-content {
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.s-box:hover > .s-content {
+    opacity: 1;
+    top: 6em;
+}
+
+.s-box:hover > .s-img {
+    height: 20em;
+    width: 20em;
+    filter: blur(0.2em);
+}
+
+.s-box:hover > .s-button {
+    top: 14em;
+    opacity: 1;
+}
+
+.s-name {
+    font-size: 2em;
+}
+
+.s-detail {
+    font-size: 1em;
+}
+
+/************************/
+/*אייקונים ראשיים************************************************************************/
+.painted {
+    margin-top: 20px;
+    margin-left: 11%;
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    background-color: white;
+    box-shadow: -3px -3px 25px -3px #888;
+}
+
+    .painted img {
+        margin-left: -20px;
+        margin-top: -5px;
+    }
+
+.line_top {
+    width: 96%;
+    height: 9px;
+    background-color: #d5b3a2;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 4%;
+}
+
+#p1 {
+    background-color: #d5b3a2; /*וורו*/
+}
+
+#p2 { /*ירוק*/
+    background-color: #99b8b3;
+}
+
+#p3 { /*צהוב*/
+    background-color: #f0e288;
+}
+
+#p4 {
+    background-color: #d5b3a2;
+}
+
+#p5 {
+    background-color: #99b8b3;
+}
+
+#p6 {
+    background-color: #f0e288;
+}
+
+.painted img + span {
+    position: relative;
+    left: 180px;
+    bottom: 0px;
+    font-family: 'Segoe Print', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 28pt;
+}
+
+
+.container {
+    flex: 0 1 700px;
+    /*    margin: auto;*/
+    padding: 10px;
+}
+
+
+.line1, .line2, .line3 {
+    height: 3px;
+    background-color: red;
+    width: 100%;
+}
+
+.line1 {
+    margin-top: 10%;
+    background-color: #d5b3a2;
+    width: 65%;
+    margin: auto;
+}
+
+.line2 {
+    background-color: #99b8b3;
+    width: 80%;
+    margin: auto;
+}
+
+.line3 {
+    background-color: #848a76;
+    width: 100%;
+    margin: auto;
+}

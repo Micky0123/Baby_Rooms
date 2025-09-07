@@ -1,0 +1,22 @@
+﻿
+.scroll-btn {
+    border-radius: 50px;
+    cursor: pointer;
+    text-align: center;
+    display: none;
+    position: fixed;
+    width: 3rem;
+    /* background-color: yellow; */
+    height: 3rem;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+    .scroll-btn:hover {
+        /* background-color: gray; */
+    }
+
+#arrow {
+    width: 40px;
+}
